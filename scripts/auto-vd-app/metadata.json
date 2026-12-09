@@ -1,0 +1,12 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Name": "Auto Virtual Desktop Per App",
+        "Description": "Opens every new application window in a new virtual desktop and closes empty ones",
+        "Icon": "preferences-desktop-virtual",
+        "Id": "auto-vd-app",
+        "Version": "2.0"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}
